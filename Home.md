@@ -1,1 +1,1 @@
-Welcome to the lopper wiki!
+Mailing list for patches and discussion: https://groups.io/g/lopper-devel
